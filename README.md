@@ -40,3 +40,4 @@ Health Informatics student (5th semester) at TH Deggendorf, based in Munich. I b
 ## Contact
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/abdul-aziz-azizi-5872871ba)
+[![Website](https://img.shields.io/badge/Website-0E6B73?style=for-the-badge&logo=googlechrome&logoColor=white)](https://azizi23507.github.io)
