@@ -33,6 +33,7 @@ Health Informatics student (5th semester) at TH Deggendorf, based in Munich. I b
 ## Certifications
 
 - AWS Certified Cloud Practitioner (2026)
+- [GitHub Foundations (GH-900)](https://learn.microsoft.com/en-us/users/abdulazizazizi-6555/credentials/d0d56cd85975f43) (2026)
 - Award for Outstanding Academic Achievement, Health Informatics, TH Deggendorf (2026)
 - Google IT Support Certificate
 
